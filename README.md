@@ -23,3 +23,14 @@ Também tenho base em JavaScript, TypeScript, React e Node.js.
 ### Contato
 
 [LinkedIn](https://www.linkedin.com/in/arthurfteixeira/)
+
+<div align="center">
+  <img height="180em" width="49%" src="https://github-readme-stats.vercel.app/api?username=TuzinF5&show_icons=true&theme=tokyonight" />
+  <img height="180em" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TuzinF5&layout=compact&langs_count=7&theme=tokyonight" />
+</div>
+
+<div align="center">
+
+  ![Snake animation](https://github.com/TuzinF5/TuzinF5/blob/output/github-contribution-grid-snake.svg)
+
+</div>
