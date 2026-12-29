@@ -1,24 +1,31 @@
 <h1 align="center">Arthur Teixeira</h1>
-<p align="center">Software Engineer no Nubank</p>
+<p align="center">Software Engineer no Nubank | Backend e telas de aplicativo</p>
 
-Trabalho com backend em Clojure, Kafka e Datomic, em sistemas distribuídos e produtos orientados a eventos.
+Sou engenheiro de software com foco em backend e sistemas distribuídos, e também desenvolvo as telas que chegam ao cliente. Projeto e evoluo microsserviços orientados a eventos com Clojure, Kafka e Datomic, com atenção a testes automatizados, tolerância a falhas e integridade dos dados.
 
-Hoje estou no NuCoin, o programa de benefícios por nível do Nubank. Antes, passei pela Caixinha Turbo, pelo Troco Turbo, pelo Nu Seguro Vida e pela Customer Interactions Platform.
+No Nubank, trabalho em produtos usados por milhões de clientes. Hoje estou no NuCoin, o programa de benefícios por nível. Antes, passei pela Caixinha Turbo, pelo Troco Turbo, pelo Nu Seguro Vida e pela Customer Interactions Platform (CIP).
 
-Gosto de levar uma iniciativa do problema ao rollout: desenho da solução, serviço, experiência no app e operação.
+O que mais gosto é cuidar de um produto de ponta a ponta: entender o problema junto com produto e design, propor a solução, construir, lançar aos poucos e acompanhar o resultado.
 
-### No Nubank
+### O que já fiz no Nubank
 
-- **NuCoin** — Números da Sorte, recompensa por pagamento em dia e Caixinha Turbo como benefício de nível.
-- **Caixinha Turbo e Troco Turbo** — metas, ciclos de benefício e confiabilidade do produto.
-- **Nu Seguro Vida** — jornada de contratação no app.
-- **Customer Interactions Platform** — orquestração de jornadas de comunicação com clientes.
+- **NuCoin:** liderei a inclusão de um novo meio de pagamento nos Números da Sorte, os sorteios do programa. Também desenvolvi telas dos sorteios no app e implementei de ponta a ponta a recompensa para quem paga o empréstimo em dia.
+- **Caixinha Turbo e Troco Turbo:** construí do zero, em dupla, o microsserviço que serviu de base para os ciclos mensais da Caixinha Turbo. No Troco Turbo, desenvolvi telas da nova jornada inicial.
+- **Nu Seguro Vida:** implementei com o time a contratação em um clique, redesenhei a API de recomendação de seguros e reforcei a proteção dos dados dos clientes.
+- **Customer Interactions Platform (CIP):** na plataforma que orquestra as jornadas de clientes com pagamento em atraso, evoluí o motor de regras e evitei processamentos duplicados no encerramento das jornadas.
 
-### Stack
+### Tecnologias e práticas
 
-Clojure · Kafka · Datomic · DynamoDB · SQL · AWS · Backend-Driven UI · testes A/B
+- **Backend e dados:** Clojure, Apache Kafka, Datomic, DynamoDB e SQL
+- **Telas de aplicativo:** Server-Driven UI, com telas escritas em Clojure no backend e exibidas no app
+- **Arquitetura:** microsserviços orientados a eventos, APIs, idempotência e decisões técnicas documentadas (RFCs e ADRs)
+- **Qualidade e operação:** testes automatizados, testes de carga, testes A/B, lançamentos graduais e monitoramento
+- **Base em desenvolvimento web:** JavaScript, TypeScript, React e Node.js
+- **IA no desenvolvimento:** uso Cursor como apoio e sempre reviso o código gerado
 
-Também tenho base em JavaScript, TypeScript, React e Node.js.
+### Projetos deste perfil
+
+Meu código no Nubank fica em repositórios privados. Os projetos públicos daqui são de estudo: a maioria é da minha formação em desenvolvimento web na Trybe, e há também exercícios de Clojure e Java.
 
 ### Contato
 
